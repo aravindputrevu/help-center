@@ -1,0 +1,11 @@
+tone_instructions: "Be concise. Include a specific suggested fix."
+
+reviews:
+ auto_review:
+  enabled: true
+  drafts: false
+ path_instructions:
+  - path: "**/*.py"
+    instructions: |
+      Review for missing type hints and incomplete docstrings,
+      empty inputs, division by zero, and Python idioms.
